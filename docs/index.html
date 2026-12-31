@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Touch Find for Microsoft Edge</title>
+<meta name="description" content="A touch-friendly find-on-page bar for Microsoft Edge. Download it and follow the install steps.">
+<meta property="og:title" content="Touch Find for Microsoft Edge">
+<meta property="og:description" content="A touch-friendly find-on-page bar. Download it and follow the install steps.">
+<meta name="theme-color" content="#0b3d91">
+<link rel="icon" href="icon32.png">
+<link rel="preload" href="atkinson-next.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="name"><img src="icon128.png" alt="" width="56" height="56">Touch Find</p>
+    <h1><mark id="demo-word">Find</mark> on page, sized for fingers</h1>
+    <p class="lead">Touch Find adds a find bar with big, easy-to-tap buttons to the page you’re reading in Microsoft Edge.</p>
+    <div class="actions">
+      <a class="button primary" href="touch-find.zip" download>Download version 1.4</a>
+      <button class="button" id="try" type="button" hidden>Try it on this page</button>
+    </div>
+    <p class="note">For Edge on a Windows, Mac or Linux computer.<span class="phone"> On a phone? Open this page on your computer to install it.</span></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section aria-labelledby="install">
+    <h2 id="install">Install it</h2>
+    <ol class="steps">
+      <li>
+        <h3>Unzip the download</h3>
+        <p>On Windows, right-click <b class="file">touch-find.zip</b> and choose <b>Extract All</b>. On a Mac, double-click it.</p>
+        <p>Put the folder somewhere you’ll keep it. Edge runs Touch Find from there, so deleting the folder removes it.</p>
+      </li>
+      <li>
+        <h3>Open Edge’s extensions page</h3>
+        <p>Paste this into the address bar and press Enter:</p>
+        <p class="copy"><code id="address">edge://extensions</code><button class="button small" id="copy" type="button" hidden>Copy</button></p>
+      </li>
+      <li>
+        <h3>Turn on Developer mode</h3>
+        <p>It’s a switch on the extensions page. If you don’t see it, open the menu at the top left of that page.</p>
+      </li>
+      <li>
+        <h3>Load the folder</h3>
+        <p>Choose <b>Load unpacked</b>, then select the unzipped folder. It’s the one with <b>manifest.json</b> inside.</p>
+      </li>
+      <li>
+        <h3>Keep the button in reach</h3>
+        <p>Select the <b>Extensions</b> icon next to the address bar and set Touch Find to show in the toolbar.</p>
+      </li>
+    </ol>
+  </section>
+
+  <section aria-labelledby="use">
+    <h2 id="use">Use it</h2>
+    <dl class="facts">
+      <div><dt>Open the bar</dt><dd>Tap the Touch Find button in the toolbar, then type what you’re looking for.</dd></div>
+      <div><dt>Search for text on the page</dt><dd>Highlight a word first, then tap the button.</dd></div>
+      <div><dt>Move between matches</dt><dd>Tap the up and down arrows, or press Enter and Shift+Enter.</dd></div>
+      <div><dt>Narrow the results</dt><dd>Turn on match case or match whole word in the bar.</dd></div>
+      <div><dt>Close the bar</dt><dd>Tap the cross, tap the toolbar button again, or press Esc in the bar.</dd></div>
+    </dl>
+  </section>
+
+  <section aria-labelledby="know">
+    <h2 id="know">Good to know</h2>
+    <dl class="facts">
+      <div><dt>Your searches stay private</dt><dd>Touch Find works inside your browser. It doesn’t collect or send anything.</dd></div>
+      <div><dt>Where it doesn’t work</dt><dd>Edge blocks extensions on its own pages, the add-ons store and the PDF viewer. The button shows N/A there.</dd></div>
+      <div><dt>Edge may show a warning</dt><dd>Edge can warn about extensions installed in Developer mode. Some work and school computers block them completely.</dd></div>
+      <div><dt>Getting a new version</dt><dd>Updates aren’t automatic. Download the new zip, replace the files in your folder, then choose <b>Reload</b> under Touch Find on the extensions page.</dd></div>
+      <div><dt>Removing it</dt><dd>Choose <b>Remove</b> under Touch Find on the extensions page, then delete the folder.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer class="wrap">
+  <a class="button primary" href="touch-find.zip" download>Download version 1.4</a>
+</footer>
+<script src="demo.js" defer></script>
+<script src="page.js" defer></script>
+</body>
+</html>
